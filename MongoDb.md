@@ -1,4 +1,4 @@
-Mongo db tips
+## Mongo db tips
 
 Create meteor db user per db, mongo command line
 
