@@ -1,5 +1,5 @@
 Welcome to the tips wiki!
 
-**Mongo**
+[MongoDb](https://github.com/sarman/tips/wiki/MongoDb)
 
-**Meteor**
+[Meteor](https://github.com/sarman/tips/wiki/Meteor)
