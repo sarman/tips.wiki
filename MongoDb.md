@@ -6,5 +6,8 @@ Create mongodb admin user
 
 Create mongodb user for db, mongo command line
 
-    db.createUser({user: "xxx", pwd: "xxx", roles: [{role: "userAdmin", db: "xxx"}]})
+use db;
+//switched to db 
+
+   db.createUser({user: "xxx",pwd: "xxx",roles: [ { role: "userAdmin", db: "db"}]})
 
